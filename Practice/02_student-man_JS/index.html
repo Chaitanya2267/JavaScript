@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang='en'>
+
+<head>
+    <meta charset='utf-8'>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <title>Student Management</title>
+    <link rel='stylesheet' href='main.css'>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Student Management System</h1>
+
+        <!-- Add Student -->
+        <section class="card">
+            <h2>Add Student</h2>
+
+            <div class="form-group">
+                <input type="number" id="studentId" placeholder="Student ID">
+                <input type="text" id="studentName" placeholder="Student Name">
+                <input type="number" id="studentMarks" placeholder="Marks (0-100)" min="0" max="100">
+
+                <button id="addBtn">Add Student</button>
+            </div>
+        </section>
+
+        <!-- Search Student -->
+        <section class="card">
+            <h2>Search Student</h2>
+            <div class="form-group">
+                <input type="number" id="searchId" placeholder="Enter Student ID">
+                <button id="searchBtn">Search</button>
+            </div>
+            <div id="searchResult"></div>
+        </section>
+
+        <!-- filter student -->
+        <section class="card">
+            <div class="section-header">
+                <h2>All Students</h2>
+                <button id="filterBtn">Show Passed Students</button>
+            </div>
+            <div id="studentList">
+
+            </div>
+        </section>
+
+        <!-- Calculate Avg -->
+        <section class="card">
+            <h2>Class Avg</h2>
+            <p id="avgResult">Avg will appear here</p>
+            <button id="avgBtn">Calculate Avg</button>
+        </section>
+
+        <!-- delete student -->
+        <section class="card">
+            <h2>Delete student</h2>
+            <div class="form-group">
+                <input type="number" id="deleteId" placeholder="Enter student ID">
+
+                <button id="deleteBtn">Delete Student</button>
+            </div>
+            <p id="deleteResult"></p>
+        </section>
+    </div>
+    <script src="index.js"></script>
+</body>
+
+</html>
