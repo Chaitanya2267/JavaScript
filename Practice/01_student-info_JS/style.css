@@ -1,0 +1,54 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f2f2f2;
+    background-color: black;
+    padding: 30px;
+}
+
+.container {
+    background-color: antiquewhite;
+    max-width: 450px;
+    padding: 20px;
+    margin: auto;
+    border-radius: 8px;
+}
+
+input {
+    padding: 10px;
+    margin: 8px 0;
+    box-sizing: border-box;
+    width: 100%;
+}
+
+button {
+    padding: 10px;
+    margin: 5px 0;
+    background: #007bff;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.subject-row {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.subject-row span {
+    width: 100px;
+    overflow-wrap: anywhere;
+}
+
+.subject-row input {
+    flex: 1;
+    min-width: 0;
+}
+
+.remove-btn {
+    background: red;
+}
+
+#result {
+    margin-top: 20px;
+}

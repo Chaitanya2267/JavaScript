@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Result Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h2>Student Result Calculator</h2>
+
+        <input type="text" id="name" placeholder="Student Name">
+        <input type="number" id="age" placeholder="Student Age">
+
+        <h3>Subject Marks</h3>
+
+        <div id="subjects"></div>
+
+        <input type="text" id="newSubject" placeholder="Enter New Subject Name">
+
+        <button onclick="addSubject()">Add Subject</button><br><br>
+
+        <button onclick="calculateResult()">Calculate Result</button><br><br>
+
+        <div id="result"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
